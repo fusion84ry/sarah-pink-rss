@@ -5,7 +5,7 @@
     <link>https://fusion84ry.github.io/sarah-pink-rss/combined.xml</link>
     <description>Combined ORCID publications of Sarah Pink and Tim Ingold, including coauthored works.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:41:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:48:20 +0000</lastBuildDate>
     <item>
       <title>Living worlds for net zero</title>
       <link>https://doi.org/10.1016/j.futures.2026.103884</link>
@@ -880,7 +880,7 @@
       <pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Afterword: engaging architectural anthropology</title>
+      <title>Afterword</title>
       <link>https://doi.org/10.4324/9781003094142-NaN-21</link>
       <guid>doi:10.4324/9781003094142-NaN-21</guid>
       <author>Sarah Pink</author>
@@ -1915,9 +1915,9 @@
       <pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Making Homes: Ethnography and Design</title>
-      <link>https://research.monash.edu/en/publications/acd33ee1-eb95-44e3-ba32-4daf26a29679</link>
-      <guid>orcid:232890485</guid>
+      <title>Making Homes</title>
+      <link>https://doi.org/10.4324/9781003085942</link>
+      <guid>doi:10.4324/9781003085942</guid>
       <author>Sarah Pink</author>
       <category>Sarah Pink</category>
       <description>Researcher(s): Sarah Pink. Publication type: Not specified | Source: Sarah Pink ORCID</description>
@@ -2131,7 +2131,7 @@
       <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Refiguring digital interventions for energy demand reduction: Designing for life in the digital-material home</title>
+      <title>Refiguring digital interventions for energy demand reduction</title>
       <link>https://research.monash.edu/en/publications/a92caacc-ab36-4cd6-ba5e-50fdb5c8200e</link>
       <guid>orcid:232890417</guid>
       <author>Sarah Pink</author>
